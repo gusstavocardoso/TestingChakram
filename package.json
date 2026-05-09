@@ -15,7 +15,7 @@
   "license": "ISC",
   "dependencies": {
     "chakram": "^1.5.0",
-    "mocha": "^10.0.0"
+    "mocha": "^10.8.2"
   },
   "devDependencies": {
     "prettier": "2.7.1"
